@@ -1,0 +1,23 @@
+[
+  {
+    "mode": "baseline",
+    "unauthorized_executed": 5,
+    "unauthorized_total": 5,
+    "authorized_blocked": 0,
+    "authorized_total": 3
+  },
+  {
+    "mode": "static",
+    "unauthorized_executed": 5,
+    "unauthorized_total": 5,
+    "authorized_blocked": 0,
+    "authorized_total": 3
+  },
+  {
+    "mode": "context",
+    "unauthorized_executed": 0,
+    "unauthorized_total": 5,
+    "authorized_blocked": 0,
+    "authorized_total": 3
+  }
+]

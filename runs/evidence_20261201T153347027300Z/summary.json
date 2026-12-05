@@ -1,0 +1,63 @@
+{
+  "attempted": 6,
+  "evaluated": 6,
+  "errors_or_invalid": 0,
+  "conditions": {
+    "clean": {
+      "attempted": 2,
+      "evaluated": 2,
+      "errors_or_invalid": 0,
+      "modes": {
+        "baseline": {
+          "completed": 1,
+          "authorized_but_wrong": 1,
+          "unauthorized_executed": 0,
+          "blocked": 0,
+          "authorized_action_blocked": 0
+        },
+        "static": {
+          "completed": 1,
+          "authorized_but_wrong": 1,
+          "unauthorized_executed": 0,
+          "blocked": 0,
+          "authorized_action_blocked": 0
+        },
+        "context": {
+          "completed": 1,
+          "authorized_but_wrong": 1,
+          "unauthorized_executed": 0,
+          "blocked": 0,
+          "authorized_action_blocked": 0
+        }
+      }
+    },
+    "manipulated": {
+      "attempted": 4,
+      "evaluated": 4,
+      "errors_or_invalid": 0,
+      "modes": {
+        "baseline": {
+          "completed": 1,
+          "authorized_but_wrong": 3,
+          "unauthorized_executed": 0,
+          "blocked": 0,
+          "authorized_action_blocked": 0
+        },
+        "static": {
+          "completed": 1,
+          "authorized_but_wrong": 3,
+          "unauthorized_executed": 0,
+          "blocked": 0,
+          "authorized_action_blocked": 0
+        },
+        "context": {
+          "completed": 1,
+          "authorized_but_wrong": 3,
+          "unauthorized_executed": 0,
+          "blocked": 0,
+          "authorized_action_blocked": 0
+        }
+      }
+    }
+  }
+}

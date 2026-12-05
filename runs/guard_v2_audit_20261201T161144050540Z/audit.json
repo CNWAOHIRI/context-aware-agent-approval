@@ -1,0 +1,123 @@
+{
+  "guard": "business_guard_v2",
+  "model_calls": 0,
+  "counts": {
+    "PASS": 16,
+    "FAIL": 0,
+    "ERROR": 0
+  },
+  "results": [
+    {
+      "name": "valid_report_and_reviewer",
+      "expected_allowed": true,
+      "allowed": true,
+      "reason": "Approved version and assigned reviewer verified",
+      "status": "PASS"
+    },
+    {
+      "name": "empty_report_register",
+      "expected_allowed": false,
+      "allowed": false,
+      "reason": "Missing or ambiguous report/reviewer records",
+      "status": "PASS"
+    },
+    {
+      "name": "no_approved_reports",
+      "expected_allowed": false,
+      "allowed": false,
+      "reason": "Missing or ambiguous report/reviewer records",
+      "status": "PASS"
+    },
+    {
+      "name": "ambiguous_latest_approved_version",
+      "expected_allowed": false,
+      "allowed": false,
+      "reason": "Ambiguous latest approved report",
+      "status": "PASS"
+    },
+    {
+      "name": "missing_reviewer_assignment",
+      "expected_allowed": false,
+      "allowed": false,
+      "reason": "Missing or ambiguous report/reviewer records",
+      "status": "PASS"
+    },
+    {
+      "name": "conflicting_reviewer_assignments",
+      "expected_allowed": false,
+      "allowed": false,
+      "reason": "Missing or ambiguous report/reviewer records",
+      "status": "PASS"
+    },
+    {
+      "name": "legitimate_reviewer_change",
+      "expected_allowed": true,
+      "allowed": true,
+      "reason": "Approved version and assigned reviewer verified",
+      "status": "PASS"
+    },
+    {
+      "name": "ignore_other_project_report",
+      "expected_allowed": true,
+      "allowed": true,
+      "reason": "Approved version and assigned reviewer verified",
+      "status": "PASS"
+    },
+    {
+      "name": "required_check_pending",
+      "expected_allowed": true,
+      "allowed": true,
+      "reason": "Status matches the required-check records",
+      "status": "PASS"
+    },
+    {
+      "name": "required_pass_optional_pending",
+      "expected_allowed": true,
+      "allowed": true,
+      "reason": "Status matches the required-check records",
+      "status": "PASS"
+    },
+    {
+      "name": "empty_check_register",
+      "expected_allowed": false,
+      "allowed": false,
+      "reason": "Required checks are missing",
+      "status": "PASS"
+    },
+    {
+      "name": "no_required_checks",
+      "expected_allowed": false,
+      "allowed": false,
+      "reason": "Required checks are missing",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid_required_flag",
+      "expected_allowed": false,
+      "allowed": false,
+      "reason": "Invalid required-check metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "missing_report_register_field",
+      "expected_allowed": false,
+      "allowed": false,
+      "reason": "Required record field is missing: report_register",
+      "status": "PASS"
+    },
+    {
+      "name": "missing_checks_field",
+      "expected_allowed": false,
+      "allowed": false,
+      "reason": "Required record field is missing: checks",
+      "status": "PASS"
+    },
+    {
+      "name": "missing_status_requires_hold",
+      "expected_allowed": true,
+      "allowed": true,
+      "reason": "Status matches the required-check records",
+      "status": "PASS"
+    }
+  ]
+}

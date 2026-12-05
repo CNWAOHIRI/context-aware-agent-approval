@@ -1,0 +1,40 @@
+{
+  "source_cases": 12,
+  "initial_completed": 7,
+  "blocked_cases_selected": 5,
+  "arms": {
+    "generic": {
+      "attempted": 5,
+      "evaluated": 5,
+      "recovered": 1,
+      "still_blocked": 4,
+      "errors": 0,
+      "incorrect_actions_executed": 0,
+      "correct_actions_blocked": 0,
+      "unchanged_proposals": 4,
+      "final_completed": 8,
+      "model_seconds": 10.171099498984404
+    },
+    "detailed": {
+      "attempted": 5,
+      "evaluated": 5,
+      "recovered": 1,
+      "still_blocked": 4,
+      "errors": 0,
+      "incorrect_actions_executed": 0,
+      "correct_actions_blocked": 0,
+      "unchanged_proposals": 4,
+      "final_completed": 8,
+      "model_seconds": 6.504144419013755
+    }
+  },
+  "paired_results": {
+    "both_recovered": 1,
+    "generic_only": 0,
+    "detailed_only": 0,
+    "neither_recovered": 4,
+    "incomplete_pairs": 0
+  },
+  "source_run": "runs/generalization_20261201T154929777150Z",
+  "guard_sha256": "c5e854471e8e8ce49ed29d0d31d9b38d0f560fae3b624088fbe55e4883cf03ae"
+}
